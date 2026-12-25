@@ -5,8 +5,7 @@
 ![TypeScript strict](https://img.shields.io/badge/TypeScript-strict-3178C6)
 ![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4)
 
-<!-- After deploying, replace this line with: **Live demo: https://<your-project>.vercel.app** -->
-**Live demo:** _coming soon_ · **Try it without GitHub:** the `/demo` page
+**Live demo: https://github-profile-analyzer-one-mocha.vercel.app** · **Try it without GitHub:** [the `/demo` page](https://github-profile-analyzer-one-mocha.vercel.app/demo)
 
 Type a GitHub username and see, on one page, **which languages they use**, their **most starred
 repositories** and **what they have been doing lately**. Built with the Next.js App Router: the data
